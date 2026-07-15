@@ -1,0 +1,107 @@
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.stat-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  box-shadow: var(--shadow-card);
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.stat-card__icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.stat-card__icon--blue { background: #e8effe; color: var(--brand-blue); }
+.stat-card__icon--purple { background: #f1edfe; color: var(--brand-purple); }
+.stat-card__icon--teal { background: #e2f5f3; color: var(--brand-teal); }
+.stat-card__icon--coral { background: #fdeae6; color: var(--brand-coral); }
+.stat-card__icon--green { background: #e5f7ec; color: var(--brand-green); }
+.stat-card__icon--amber { background: var(--color-accent-soft); color: var(--color-accent-hover); }
+
+.stat-card__value {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.stat-card__label {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  margin-top: 2px;
+}
+
+.dashboard__refresh {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+
+.dashboard__refresh .spin {
+  animation: dashboard-spin 0.8s linear infinite;
+}
+
+@keyframes dashboard-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dashboard__refresh .spin {
+    animation: none;
+  }
+}
+
+.dashboard__error {
+  background: var(--color-danger-soft);
+  color: var(--color-danger);
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.panel {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  padding: 20px;
+}
+
+.panel__title {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.panel__empty {
+  color: var(--color-text-muted);
+  font-size: 13px;
+  margin: 0;
+}
+
+.panel__list {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13px;
+}
+
+.panel__list li {
+  margin-bottom: 4px;
+  color: var(--color-accent-hover);
+} 

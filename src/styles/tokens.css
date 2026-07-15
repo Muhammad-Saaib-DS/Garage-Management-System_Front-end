@@ -1,0 +1,93 @@
+:root {
+  /* ---- Color tokens ---- */
+  --color-bg: #f2f3f5;
+  --color-surface: #ffffff;
+  --color-sidebar: #1b1f24;
+  --color-sidebar-hover: #262b32;
+  --color-border: #e2e4e8;
+  --color-text: #1b1f24;
+  --color-text-muted: #6b7280;
+  --color-text-inverse: #f2f3f5;
+
+  --color-accent: #e8963c;       /* work-light amber — admin panel primary actions */
+  --color-accent-hover: #d6822a;
+  --color-accent-soft: #fdf1e2;
+
+  --color-success: #3f9142;
+  --color-success-soft: #e9f5ea;
+  --color-info: #3d6fb4;
+  --color-info-soft: #e8eefa;
+  --color-danger: #c0392b;
+  --color-danger-soft: #fbeae8;
+
+  /* ---- Marketing site palette (used on the public landing page) ---- */
+  --brand-blue: #2f6fed;
+  --brand-blue-dark: #1f4fc4;
+  --brand-purple: #7c5cfc;
+  --brand-teal: #0d9488;
+  --brand-coral: #f0654b;
+  --brand-green: #16a35a;
+  --brand-navy: #0f1b3d;
+
+  /* ---- Typography ---- */
+  --font-display: "Space Grotesk", "Segoe UI", sans-serif;
+  --font-body: "Inter", "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "Consolas", monospace;
+
+  /* ---- Layout ---- */
+  --sidebar-width: 240px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --shadow-card: 0 1px 2px rgba(27, 31, 36, 0.06), 0 1px 8px rgba(27, 31, 36, 0.04);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+.mono {
+  font-family: var(--font-mono);
+}

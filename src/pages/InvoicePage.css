@@ -1,0 +1,63 @@
+.invoice__loading {
+  color: var(--color-text-muted);
+  font-size: 13px;
+}
+
+.invoice__form {
+  margin-bottom: 20px;
+}
+
+.invoice__form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.invoice__form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.invoice__form-grid input,
+.invoice__form-grid select {
+  padding: 8px 10px;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  font-size: 13px;
+  color: var(--color-text);
+}
+
+.invoice__totals {
+  width: 280px;
+  margin-left: auto;
+  margin-top: 12px;
+}
+
+.invoice__totals div {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 4px;
+  font-size: 13px;
+}
+
+.invoice__totals-discount {
+  color: var(--acc-red, #E5484D);
+}
+
+.invoice__totals-grand {
+  font-size: 16px;
+  font-weight: 700;
+  border-top: 2px solid var(--color-border);
+  margin-top: 6px;
+  padding-top: 10px !important;
+}
+
+.invoice__actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
